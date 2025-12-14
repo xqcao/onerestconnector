@@ -1,0 +1,10 @@
+{
+  "statusCode": 200,
+  "responseBody": "{\"id\": 1, \"name\": \"John Doe\", \"email\": \"john@example.com\", \"age\": 30, \"createdAt\": \"2025-12-14T10:30:00Z\"}",
+  "responseHeaders": {
+    "Content-Type": "application/json",
+    "Content-Length": "85",
+    "Date": "Sun, 14 Dec 2025 17:14:23 GMT",
+    "Server": "Apache/2.4.41"
+  }
+}

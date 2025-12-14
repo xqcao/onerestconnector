@@ -1,0 +1,9 @@
+{
+  "method": "PUT",
+  "url": "https://api.example.com/users/1",
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer YOUR_TOKEN_HERE"
+  },
+  "payload": "{\"name\": \"Jane Doe\", \"email\": \"jane@example.com\", \"age\": 28}"
+}
